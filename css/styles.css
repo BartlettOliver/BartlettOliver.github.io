@@ -513,3 +513,136 @@ footer {
     padding: 0.6rem 0;
   }
 }
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes rise-scale {
+  from {
+    opacity: 0;
+    transform: translateY(18px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.site-header {
+  animation: fade-in 0.7s ease both;
+}
+
+.hero-grid > div:first-child > * {
+  animation: rise-in 0.8s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.hero-grid > div:first-child > *:nth-child(1) {
+  animation-delay: 0.08s;
+}
+
+.hero-grid > div:first-child > *:nth-child(2) {
+  animation-delay: 0.18s;
+}
+
+.hero-grid > div:first-child > *:nth-child(3) {
+  animation-delay: 0.28s;
+}
+
+.portrait-frame {
+  animation: rise-scale 0.95s cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation-delay: 0.22s;
+}
+
+.project-hero .wrap > * {
+  animation: rise-in 0.75s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.project-hero .wrap > *:nth-child(1) {
+  animation-delay: 0.05s;
+}
+
+.project-hero .wrap > *:nth-child(2) {
+  animation-delay: 0.12s;
+}
+
+.project-hero .wrap > *:nth-child(3) {
+  animation-delay: 0.2s;
+}
+
+.project-hero .wrap > *:nth-child(4) {
+  animation-delay: 0.26s;
+}
+
+.project-hero .wrap > *:nth-child(5) {
+  animation-delay: 0.32s;
+}
+
+.project-hero .wrap > *:nth-child(6) {
+  animation-delay: 0.38s;
+}
+
+.project-hero .wrap > *:nth-child(7) {
+  animation-delay: 0.44s;
+}
+
+.project-hero .wrap > *:nth-child(8) {
+  animation-delay: 0.5s;
+}
+
+.project-hero .wrap > *:nth-child(9) {
+  animation-delay: 0.56s;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(16px);
+  transition:
+    opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal.is-in {
+  opacity: 1;
+  transform: none;
+}
+
+.project-card.reveal.is-in:hover {
+  transform: translateY(-4px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-header,
+  .hero-grid > div:first-child > *,
+  .portrait-frame,
+  .project-hero .wrap > * {
+    animation: none;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+.no-js .reveal {
+  opacity: 1;
+  transform: none;
+}

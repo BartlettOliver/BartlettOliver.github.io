@@ -1,3 +1,5 @@
+document.documentElement.classList.remove("no-js");
+
 const toggle = document.querySelector(".menu-toggle");
 const nav = document.querySelector("nav");
 
@@ -97,3 +99,30 @@ function setupPlayer(root) {
 }
 
 document.querySelectorAll("[data-player]").forEach(setupPlayer);
+
+const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+const revealItems = document.querySelectorAll(".reveal");
+
+if (reduceMotion) {
+  revealItems.forEach((el) => el.classList.add("is-in"));
+} else {
+  document.querySelectorAll(".project-card.reveal").forEach((el, i) => {
+    el.style.transitionDelay = `${i * 90}ms`;
+  });
+  document.querySelectorAll(".about-block.reveal").forEach((el, i) => {
+    el.style.transitionDelay = `${i * 90}ms`;
+  });
+
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add("is-in");
+        observer.unobserve(entry.target);
+      });
+    },
+    { threshold: 0.16, rootMargin: "0px 0px -8% 0px" }
+  );
+
+  revealItems.forEach((el) => observer.observe(el));
+}
