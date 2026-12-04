@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Multiplayer Wizard game — Oliver Bartlett</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,560&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="icon" href="../assets/images/favicon.jpg" type="image/jpeg">
+  <link rel="apple-touch-icon" href="../assets/images/favicon.jpg">
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="../index.html">Oliver Bartlett</a>
+      <nav>
+        <a href="../index.html#projects">Projects</a>
+        <a href="../index.html#about">About</a>
+        <a href="../assets/docs/Oliver_Bartlett_CV.pdf">CV</a>
+        <a class="btn btn-oak" href="../index.html#contact">Let’s talk</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="project-hero">
+    <div class="wrap">
+      <a class="back" href="../index.html#projects">← Back to projects</a>
+      <div class="player" data-player>
+        <video playsinline preload="auto" poster="../assets/images/wizard.jpg">
+          <source src="../assets/videos/wizard.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+        <div class="player-ui">
+          <button type="button" class="player-play" aria-label="Play">Play</button>
+          <input class="player-seek" type="range" min="0" max="1000" value="0" step="1" aria-label="Seek">
+          <span class="player-time">0:00 / 0:00</span>
+        </div>
+      </div>
+      <p class="kicker">BFX Game Jam · 48 hours · Theme: Connection</p>
+      <h1>Multiplayer Wizard game (Game Jam)</h1>
+      <p class="lede">Software engineer for networking and abilities on a real-time multiplayer prototype.</p>
+      <div class="meta">
+        <span>Role: Networking & abilities</span>
+        <span>Unity · Netcode · C#</span>
+      </div>
+      <div class="prose">
+        <p>This prototype was built in 48 hours for the BFX 2024 Game Jam around the theme Connection. I focused on networking and abilities: the systems that had to feel fair and readable while several players shared the same fight.</p>
+        <p>I designed and implemented a real-time projectile system with Unity Netcode, with accurate hit detection and server-side validation. Client-side prediction helped keep movement and shots responsive, and I spent time hunting down client-server desync so the online play stayed smooth under jam constraints.</p>
+        <p>I also worked with designers and artists on controls and balance, so the abilities landed as something you could pick up quickly in a short play session rather than a pile of netcode with no game around it.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">© Oliver Bartlett · Games Software Engineer</div>
+  </footer>
+  <script src="../js/main.js"></script>
+</body>
+</html>

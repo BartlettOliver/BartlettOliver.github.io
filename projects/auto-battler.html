@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Auto Battler — Oliver Bartlett</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,560&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="icon" href="../assets/images/favicon.jpg" type="image/jpeg">
+  <link rel="apple-touch-icon" href="../assets/images/favicon.jpg">
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="../index.html">Oliver Bartlett</a>
+      <nav>
+        <a href="../index.html#projects">Projects</a>
+        <a href="../index.html#about">About</a>
+        <a href="../assets/docs/Oliver_Bartlett_CV.pdf">CV</a>
+        <a class="btn btn-oak" href="../index.html#contact">Let’s talk</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="project-hero">
+    <div class="wrap">
+      <a class="back" href="../index.html#projects">← Back to projects</a>
+      <img class="project-still" src="../assets/images/auto-battler.png" alt="Auto Battler preparation screen showing the board, shop, and unit stats">
+      <p class="kicker">Individual project · 1v1 multiplayer prototype · 2026</p>
+      <h1>Auto Battler</h1>
+      <p class="lede">Optimising 1v1 strategic depth through dynamic trait mutations and tactical interaction cards.</p>
+      <div class="meta">
+        <span>Unity · C# · server-authoritative netcode</span>
+        <span>Dissertation</span>
+      </div>
+      <div class="prose">
+        <p>Most auto-battlers are built for eight-player lobbies. In that format a large pool of opponents can hide how quickly a match settles into one optimal composition, and once combat starts the player is often just watching. This project asked whether the genre can work as a focused 1v1: higher stakes, fewer hiding places, and enough mechanical depth that the fight stays yours to play.</p>
+        <p>I built a networked prototype in Unity with a server-authoritative model so gold, shops, board state and combat stay fair between two clients. On top of that sit two systems from the dissertation. Dynamic trait mutations rewrite how unit traits behave mid-match, so a composition that was winning early can lose its edge and you have to rebuild rather than lock one plan. Tactical interaction cards, used through a networked Command Dock, let you step into combat: override targeting, focus fire a threat, and cut the luck of AI pathing.</p>
+        <p>Those systems were there for a reason. High-level auto-battler play can reward losing on purpose to farm gold, and in a 1v1 there is nobody else to punish that. Mutations force the early and mid game to stay honest. The Command Dock attacks the spectator problem: instead of hoping the AI aims at the right unit, you choose.</p>
+        <p>Playtesters compared a standard version with the enhanced one. People reported more control, more satisfaction, and a stronger sense that they were actually fighting their opponent. The finding I care about is simple: a 1v1 auto-battler can feel competitive if you give players the tools to change strategy and to intervene in the battle itself.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">© Oliver Bartlett · Games Software Engineer</div>
+  </footer>
+  <script src="../js/main.js"></script>
+</body>
+</html>
